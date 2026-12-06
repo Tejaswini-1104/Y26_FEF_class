@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Design</title>
+    
+    <style>
+        html{
+            font-size:16px;
+        }
+        
+        *{
+            box-sizing:border-box;
+        }
+
+        body{
+            margin:0;
+            font-family:Arial, sans-serif;
+            background-color: #710f0f;
+        }
+
+        .container{
+            width:100%;
+            min-height: 100vh;
+            padding:2rem;
+            background-color: rgb(108, 156, 172);
+            text-align:center;
+        }
+
+        h1{
+            font-size:clamp(24px,5vw,48px);
+            /* font-size: 50px; */
+        }
+
+        p{
+            font-size:clamp(14px,2vw,20px);
+            line-height: 1.6;
+        }
+
+        .card{
+            width:90%;
+            padding:1rem;
+            margin:1rem auto;
+            background-color: rgb(194, 196, 197);
+            border-radius: 10px;
+        }
+
+        .card h2{
+            font-size: 1.5rem;
+        }
+
+        .card p{
+            width:100%;
+        }
+
+        .banner{
+            width:80vw;
+            height:20vh;
+             margin:auto;
+             background-color: rgb(133, 222, 133);
+             display:flex;
+            border-radius: 20px;
+        }
+
+        @media(min-width:768px){
+            .comtainer{
+                width:90%;
+                margin:auto;
+            }
+
+            .card{
+                width:70%;
+            }
+        }
+
+        @media(min-width:1024px){
+            .comtainer{
+                width:80%;
+                
+            }
+
+            .card{
+                width:50%;
+            }
+        }
+
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Responsive web design</h1>
+        <p>
+            one website adapts to mobile,laptop abd tablet.
+        </p>
+    
+
+    <div class="banner">
+        <h2>Welcome to CSE Department</h2>
+    </div>
+
+    <div class="card">
+        <h2>Mobile-first design</h2>
+        <p>Responsive design uses media quaries flexible units and
+             responsive triography to adjust the web page according to
+            different screen sizes
+        </p>
+    </div>
+    </div>
+</body>
+</html>
