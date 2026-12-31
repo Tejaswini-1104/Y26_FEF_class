@@ -1,0 +1,9 @@
+ React command prompts:
+change terminal to cmd mode
+*npm create vite@latest name
+*react>java script>oxlint>yes>yes
+*clt+c=new cmd line
+*cd name= to change the directory
+*npm install=if it is required
+*npm run dev
+*port number=5173
